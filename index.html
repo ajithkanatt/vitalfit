@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VitalFit, the wellness tracker that fits between meetings</title>
+<meta name="description" content="VitalFit tracks sleep, movement, water and mood in one daily check-in, made for busy professionals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="#top" aria-label="VitalFit home">Vital<span>Fit</span></a>
+    <ul class="nav__links">
+      <li><a href="#habits">The habits</a></li>
+      <li><a href="#day">Your day</a></li>
+      <li><a class="btn btn--nav" href="#try" data-cta="try-free">Try it free</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>Wellness that fits between meetings.</h1>
+        <p class="lead">Sleep, movement, water and mood in one daily check-in.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#try" data-cta="try-free">Try VitalFit free</a>
+          <a class="btn" href="#day">See a day</a>
+        </div>
+      </div>
+
+      <div class="app" data-slot="hero" data-kind="product" data-alt="The VitalFit Today screen: sleep, water, steps and mood for the day">
+        <p class="sticker" data-keep>Free to try</p>
+        <div class="app__sheet">
+          <div class="app__head">
+            <p class="app__title">Today</p>
+            <p class="app__meta">Tuesday</p>
+          </div>
+          <div class="tiles">
+            <div class="tile tile--sleep">
+              <span class="tile__label">Sleep</span>
+              <span class="tile__value">7<small>h</small> 20<small>m</small></span>
+            </div>
+            <button class="tile tile--water" type="button" data-water aria-describedby="water-hint">
+              <span class="tile__label">Water</span>
+              <span class="tile__value"><span data-water-n>4</span> <small>of 8</small></span>
+              <span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span>
+              <span class="tile__hint" id="water-hint" aria-live="polite">Tap for a glass</span>
+            </button>
+            <div class="tile tile--move">
+              <span class="tile__label">Move</span>
+              <span class="tile__value">3,400 <small>steps</small></span>
+            </div>
+            <fieldset class="tile tile--mood mood">
+              <legend>Mood</legend>
+              <label class="pill"><input type="radio" name="mood" value="frazzled"><span>Frazzled</span></label>
+              <label class="pill"><input type="radio" name="mood" value="fine" checked><span>Fine</span></label>
+              <label class="pill"><input type="radio" name="mood" value="great"><span>Great</span></label>
+            </fieldset>
+          </div>
+          <p class="nudge"><span>Next: <b>a two-minute stretch</b> after your next call</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section habits" id="habits" aria-labelledby="habits-h">
+    <div class="container grid12">
+      <div class="headblock">
+        <h2 id="habits-h">Five habits, one check-in.</h2>
+        <p class="lead">A minute in the morning, small nudges after that.</p>
+      </div>
+      <ul class="habits__rows">
+        <li style="--dot: var(--color-sugar)"><h3>Sleep</h3><p>One tap, even when the answer is “not enough”.</p></li>
+        <li style="--dot: var(--color-sand)"><h3>Move</h3><p>Stairs, stretches and the coffee run all count.</p></li>
+        <li style="--dot: var(--color-mint)"><h3>Water</h3><p>A nudge before the 3pm headache, not after.</p></li>
+        <li style="--dot: var(--color-accent-3)"><h3>Mood</h3><p>Three words, no essay. See the pattern by Friday.</p></li>
+        <li style="--dot: var(--color-accent)"><h3>Focus</h3><p>Two quiet minutes between calls, timed for you.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section--l day" id="day" aria-labelledby="day-h">
+    <div class="container grid12 day__grid">
+      <div class="headblock">
+        <h2 id="day-h">Your day, between the meetings.</h2>
+      </div>
+      <ol class="day__steps">
+        <li data-step="0"><h3>Before the first call</h3><p>A one-minute check-in: how you slept, how you feel, what today holds.</p></li>
+        <li data-step="1"><h3>Between back-to-backs</h3><p>A two-minute stretch, timed so your next call still starts on time.</p></li>
+        <li data-step="2"><h3>The 3pm slump</h3><p>Water and a lap of the block, before the biscuit tin wins.</p></li>
+        <li data-step="3"><h3>Lights out</h3><p>A gentle wind-down, so tomorrow’s 9am feels less personal.</p></li>
+      </ol>
+      <div class="day__visual app" data-slot="day" data-kind="product" data-alt="VitalFit screens through the day: morning check-in, stretch timer, water, wind-down">
+        <div class="app__sheet screen" aria-live="polite">
+          <div class="app__head"><p class="app__title" data-screen-title>Morning</p><p class="app__meta">Example day</p></div>
+          <div data-state="0" class="is-on">
+            <p class="screen__q">How did you sleep?</p>
+            <div class="fakepills" aria-hidden="true"><span>Badly</span><span class="is-picked">Fine</span><span>Like a log</span></div>
+            <div class="screen__row"><span>Bedtime</span><b>23:40</b></div>
+            <div class="screen__row"><span>First call</span><b>9:30</b></div>
+          </div>
+          <div data-state="1">
+            <p class="screen__q">Stand up. Reach for the ceiling.</p>
+            <p class="screen__big">2:00</p>
+            <div class="bar" aria-hidden="true"><i style="--p: 0.35"></i></div>
+          </div>
+          <div data-state="2">
+            <p class="screen__q">Water first, then a short walk.</p>
+            <p class="screen__big">5 <small class="app__meta">of 8 glasses</small></p>
+            <div class="bar" aria-hidden="true"><i style="--p: 0.625"></i></div>
+          </div>
+          <div data-state="3">
+            <p class="screen__q">Screens down in twenty minutes.</p>
+            <div class="screen__row"><span>Stretches today</span><b>3</b></div>
+            <div class="screen__row"><span>Water</span><b>7 of 8</b></div>
+            <div class="screen__row"><span>Tomorrow’s first call</span><b>9:00</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="swap" aria-labelledby="swap-h">
+    <div class="container grid12 swap__grid">
+      <div class="headblock">
+        <h2 id="swap-h">Swap five apps for one.</h2>
+        <p class="lead">Your phone, before and after.</p>
+      </div>
+      <div class="sheets">
+        <div class="sheet sheet--before">
+          <h3>Before</h3>
+          <ul><li>A step counter</li><li>A sleep app</li><li>A water reminder you muted</li><li>A meditation app, opened once</li></ul>
+        </div>
+        <div class="sheet sheet--after">
+          <h3>With VitalFit</h3>
+          <ul><li>One morning check-in</li><li>Nudges that fit your day</li><li>A Friday look at what changed</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section week" aria-labelledby="week-h">
+    <div class="container grid12 week__grid">
+      <div class="headblock">
+        <h2 id="week-h">What’s your week like?</h2>
+        <fieldset class="choices">
+          <legend>Pick the one that sounds most like you</legend>
+          <label class="pill"><input type="radio" name="week" id="w1" value="calls"><span>Back-to-back calls</span></label>
+          <label class="pill"><input type="radio" name="week" id="w2" value="travel"><span>On the road</span></label>
+          <label class="pill"><input type="radio" name="week" id="w3" value="desk"><span>Desk all day</span></label>
+          <label class="pill"><input type="radio" name="week" id="w4" value="late"><span>Late nights</span></label>
+        </fieldset>
+        <p class="result" aria-live="polite">
+          <span data-r="1">VitalFit starts you with <mark>a stretch between calls</mark> and water before the slump.</span>
+          <span data-r="2">VitalFit starts you with <mark>sleep nudges that follow your time zone</mark>.</span>
+          <span data-r="3">VitalFit starts you with <mark>a walk nudge every couple of hours</mark>.</span>
+          <span data-r="4">VitalFit starts you with <mark>a wind-down before midnight</mark>.</span>
+        </p>
+      </div>
+      <div class="app plan" data-slot="plan" data-kind="product" data-alt="The VitalFit starter plan screen for the chosen kind of week">
+        <div class="app__sheet screen">
+          <div class="app__head"><p class="app__title">Your starter plan</p><p class="app__meta">Example</p></div>
+          <div class="plan__v" data-r="1"><div class="screen__row"><span>Between calls</span><b>Stretch</b></div><div class="screen__row"><span>Mid-afternoon</span><b>Water</b></div><div class="screen__row"><span>After the last call</span><b>Walk</b></div></div>
+          <div class="plan__v" data-r="2"><div class="screen__row"><span>On arrival</span><b>Water</b></div><div class="screen__row"><span>Local evening</span><b>Wind down</b></div><div class="screen__row"><span>Next morning</span><b>Sleep check</b></div></div>
+          <div class="plan__v" data-r="3"><div class="screen__row"><span>Mid-morning</span><b>Walk</b></div><div class="screen__row"><span>Lunch</span><b>Away from the desk</b></div><div class="screen__row"><span>Mid-afternoon</span><b>Stretch</b></div></div>
+          <div class="plan__v" data-r="4"><div class="screen__row"><span>Late evening</span><b>Screens down</b></div><div class="screen__row"><span>Before bed</span><b>Mood</b></div><div class="screen__row"><span>Next morning</span><b>Sleep check</b></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" id="try" aria-labelledby="try-h">
+    <div class="container close__grid">
+      <div class="headblock">
+        <h2 id="try-h">Start tomorrow morning.</h2>
+        <p class="lead">Free to try. One check-in, then see how you feel.</p>
+        <a class="btn btn--primary" href="#try" data-cta="try-free">Try VitalFit free</a>
+      </div>
+      <div class="app" data-slot="close" data-kind="product" data-alt="The VitalFit evening wrap-up screen">
+        <div class="app__sheet screen">
+          <div class="app__head"><p class="app__title">Tonight</p><p class="app__meta">Example day</p></div>
+          <p class="screen__q">Not bad for a day of eight meetings.</p>
+          <div class="screen__row"><span>Water</span><b>6 of 8</b></div>
+          <div class="screen__row"><span>Stretches</span><b>3</b></div>
+          <div class="screen__row"><span>Mood</span><b>Fine, then great</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot__letter">
+      <p>Now go drink some water.</p>
+      <p class="foot__sign">Love, the VitalFit team. <time datetime="2026-12">December 2026</time></p>
+    </div>
+    <div class="foot__bottom">
+      <ul class="foot__links">
+        <li><a href="#habits">The habits</a></li>
+        <li><a href="#day">Your day</a></li>
+        <li><a href="#try" data-cta="try-free">Try it free</a></li>
+      </ul>
+      <p>© 2026 VitalFit</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// the water tile: one more glass per press
+(() => {
+  const tile = document.querySelector('[data-water]');
+  if (!tile) return;
+  const n = tile.querySelector('[data-water-n]'), pips = tile.querySelectorAll('.pips i'), hint = tile.querySelector('.tile__hint');
+  let count = 4;
+  tile.addEventListener('click', () => {
+    count = count >= 8 ? 0 : count + 1;
+    n.textContent = count;
+    pips.forEach((p, i) => p.classList.toggle('on', i < count));
+    hint.textContent = count === 8 ? 'All eight. Tap to start again' : count === 0 ? 'Fresh start. Tap for a glass' : 'Tap for a glass';
+  });
+})();
+// the day: the pinned screen follows the moment in view
+(() => {
+  const states = document.querySelectorAll('.day__visual [data-state]');
+  const title = document.querySelector('[data-screen-title]');
+  const names = ['Morning', 'Midday', '3pm', 'Evening'];
+  if (!states.length || !matchMedia('(min-width: 60rem)').matches) return;
+  const show = (i) => { states.forEach((s) => s.classList.toggle('is-on', s.dataset.state === String(i))); title.textContent = names[i]; };
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) show(e.target.dataset.step); }), { rootMargin: '-45% 0px -45% 0px' });
+  document.querySelectorAll('.day__steps [data-step]').forEach((li) => io.observe(li));
+})();
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

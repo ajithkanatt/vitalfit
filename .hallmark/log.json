@@ -1,0 +1,33 @@
+[
+ {
+  "shape": "Narrative Workflow",
+  "theme": "hum",
+  "axes": "light/rounded-sans/chromatic-yellow",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "letter close",
+  "imagery": "product built x3, library 1 natural",
+  "photos": [
+   "Yogi_unrolling_yoga_mat_on_the_floor._(50214718967).jpg"
+  ],
+  "entry": "none",
+  "fingerprint": "stage/rows/pinned/ink-band/choice-photo/pear-close",
+  "sections": [
+   "hero",
+   "rows",
+   "pinned",
+   "band",
+   "choice+photo",
+   "band-close",
+   "footer"
+  ],
+  "signature": "Today screen as pressable card-stock tiles",
+  "waived": [
+   "77",
+   "81"
+  ],
+  "prompt": "VitalFit holistic wellness tracker for busy professionals",
+  "date": "2026-12-04",
+  "mode": "build"
+ }
+]
